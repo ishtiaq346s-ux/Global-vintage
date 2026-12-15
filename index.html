@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Vintage | Vintage Fashion Marketplace</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #252525;
+  background: #faf9f6;
+}
+header {
+  background: #182b25;
+  color: white;
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.logo { font-size: 25px; font-weight: bold; }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 14px;
+}
+.hero {
+  text-align: center;
+  padding: 85px 20px;
+  background: #e9e4d8;
+}
+.hero h1 { font-size: 43px; margin: 0 0 15px; }
+.hero p { font-size: 17px; line-height: 1.7; }
+.btn {
+  display: inline-block;
+  background: #182b25;
+  color: white;
+  padding: 14px 28px;
+  text-decoration: none;
+  margin-top: 15px;
+  border-radius: 4px;
+}
+section { padding: 55px 7%; text-align: center; }
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+  gap: 20px;
+}
+.category {
+  background: white;
+  padding: 35px 15px;
+  border: 1px solid #e5e0d6;
+  border-radius: 6px;
+}
+.category h3 { font-size: 22px; }
+.features {
+  background: #182b25;
+  color: white;
+  line-height: 2;
+}
+footer {
+  background: #111d19;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">GLOBAL VINTAGE</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>Discover Vintage Fashion</h1>
+  <p>Shop unique pre-loved clothing, shoes and bags.<br>
+  Bringing vintage fashion from sellers to customers across the UK and EU.</p>
+  <a class="btn" href="#categories">Explore Collection</a>
+</div>
+
+<section id="categories">
+  <h2>Shop Our Categories</h2>
+  <p>Discover something special.</p>
+  <div class="categories">
+    <div class="category">
+      <h3>Clothes</h3>
+      <p>Vintage and pre-loved fashion.</p>
+    </div>
+    <div class="category">
+      <h3>Shoes</h3>
+      <p>Find your perfect pair.</p>
+    </div>
+    <div class="category">
+      <h3>Bags</h3>
+      <p>Unique bags and accessories.</p>
+    </div>
+  </div>
+</section>
+
+<section class="features" id="about">
+  <h2>Welcome to Global Vintage</h2>
+  <p>A marketplace connecting vintage sellers and fashion lovers.</p>
+  <p>UK and EU Marketplace | Prices in GBP (£)</p>
+  <p>Estimated delivery: 24–30 days</p>
+</section>
+
+<section id="contact">
+  <h2>Join Global Vintage</h2>
+  <p>Our marketplace is being developed.</p>
+</section>
+
+<footer>
+  <p>© 2026 Global Vintage. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
